@@ -1,0 +1,39 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: black;
+}
+
+#Expression {
+    width: 100%;
+    padding: 10px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    border: 2px solid skyblue;
+    outline: none;
+    text-align: right;
+    color: white;
+}
+
+button {
+    width: 60px;
+    height: 50px;
+    margin: 5px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.1s ease-in-out;
+}
+
+button:hover {
+    transform: scale(1.10);
+}
+
+.equal-btn {
+    background: #16a34a; /* green-600 */
+    color: white;
+    height: 90%;
+}
